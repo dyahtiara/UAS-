@@ -1,174 +1,292 @@
 <!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Saya</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#profile">Profile</a></li>
-          <li><a href="#karya">Karya & Project</a></li>
-          <li><a href="#media">Media</a></li>
-          <li><a href="#informasi">Informasi</a></li>
-          <li><a href="#kontak">Kontak</a></li>
-        </ul>
-      </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Dyah Tiara Prameswari</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <header class="navbar navbar-expand-lg navbar-dark bg-pink fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">MyPortofolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profile"><i class="fas fa-user"></i> Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#karya"><i class="fas fa-project-diagram"></i> Karya & Project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#media"><i class="fas fa-photo-video"></i> Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#informasi"><i class="fas fa-info-circle"></i> Informasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak"><i class="fas fa-envelope"></i> Kontak</a></li>
+                </ul>
+            </div>
+        </div>
     </header>
 
-    <section id="home">
-      <h1>Selamat Datang di Portofolio Dyah Tiara Prameswari</h1>
-      <p>Halaman utama website portofolio.</p>
+    <!-- Parallax Background Layers -->
+    <div class="parallax-layer layer-1"></div>
+    <div class="parallax-layer layer-2"></div>
+    <div class="parallax-layer layer-3"></div>
+
+    <!-- Sections -->
+    <section id="home" class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="container text-center">
+            <h1 class="display-4"> HALLO! Saya Dyah Tiara Prameswari</h1>
+            <p class="lead"> Selamat Datang di Website portofolio.</p>
+            <a href="#profile" class="btn btn-light btn-lg"> Ayo Jelajahi </a>
+        </div>
     </section>
 
-    <section id="profile">
-      <h2>Profile</h2>
-      <div class="sub-section">
-        <h3>Data Diri</h3>
-        <p>Nama: [Dyah Tiara Prameswari]</p>
-        <p>NIM: [251011700834]</p>
-        <p>Kelas: [01SIFP017]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Keahlian</h3>
-        <p>Keahlian: [GATAU, e.g., Web Development]</p>
-        <p>Minat: [Berbisnis, e.g., Teknologi]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Pengalaman Kerja</h3>
-        <p>[Pengalaman kerja Anda, atau kosongkan jika tidak ada]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Pendidikan</h3>
-        <p>Riwayat Sekolah: [Riwayat pendidikan Anda]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Kontak</h3>
-        <p>Email: <div dyah.tiara200@gmail.com="email"></div></p>
-        <p>Alamat: <div jl.H.Jimin No 12A></div></p>
-      </div>
+    <section id="profile" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Profile</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-id-card"></i> Data Diri</h5>
+                            <p>Nama: Dyah Tiara Prameswari </p>
+                            <p>NIM: 251011700834</p>
+                            <p>Kelas: 01SIPF017</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-tools"></i> Keahlian</h5>
+                            <p> Manajemen Bisnis </p>
+                            <p> Web Depeloper</p>
+                            <p> Analisis Data</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-briefcase"></i> Pengalaman Kerja</h5>
+                            <p>PT. bla bla bla</p>
+                            <p>PT. bla bla bla</p>
+                            <p>PT. bla bla bla</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-graduation-cap"></i> Pendidikan</h5>
+                            <p> SDN 09 PAGI</p>
+                            <p> SMPN 215 Jakarta</p>
+                            <p> SMAN 90 Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-address-book"></i> Kontak</h5>
+                            <p>Email: dyah.tiara200@gmail.com</p>
+                            <p>Alamat: Jl.H.Jimin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="karya">
-      <h2>Karya & Project</h2>
-      <div class="sub-section">
-        <h3>Karya atau Project</h3>
-        <p>
-          Website atau karya yang pernah dibuat: [Deskripsi, e.g., Link ke
-          GitHub atau demo]
-        </p>
-      </div>
+    <section id="karya" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Karya & Project</h2>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-code"></i> Karya atau Project</h5>
+                            <p>Website atau Karya: [Deskripsi karya Anda]</p>
+                            <a href="c:\Users\Joko susilo\Downloads\foto berita portal.png" class="btn btn-primary">Lihat Karya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="media">
-      <h2>Media</h2>
-      <div class="sub-section">
-        <h3>Video</h3>
-        <video controls>
-          <source src="assets/video.mp4" type="video/mp4" />
-          Browser Anda tidak mendukung video.
-        </video>
-      </div>
-      <div class="sub-section">
-        <h3>Audio</h3>
-        <audio controls>
-          <source src="assets/audio.mp3" type="audio/mpeg" />
-          Browser Anda tidak mendukung audio.
-        </audio>
-      </div>
-      <div class="sub-section">
-        <h3>Gambar</h3>
-        <img src="assets/gambar1.jpg" alt="Gambar 1" />
-        <img src="assets/gambar2.jpg" alt="Gambar 2" />
-      </div>
-      <div class="sub-section">
-        <h3>Dokumen</h3>
-        <embed
-          src="assets/dokumen.pdf"
-          type="application/pdf"
-          width="600"
-          height="400"
-        />
-      </div>
+    <section id="media" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Media</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-video"></i> Video</h5>
+                            <video controls class="w-100">
+                                <source src="PROFIL UNIVERSITAS PAMULANG 2023.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-music"></i> Audio</h5>
+                            <audio controls class="w-100">
+                                <source src="wall's-ice-cream-song-(suara-es-krim-wall's-keliling)-made-with-Voicemod.mp3" type="audio/mpeg">
+                            </audio>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-images"></i> Gambar</h5>
+                            <div class="d-flex flex-wrap">
+                                <img src="gambar 1.jpg" class="img-thumbnail m-1" alt="Gambar 1" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src)">
+                                <img src="gambar 2.jpg" class="img-thumbnail m-1" alt="Gambar 2" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src)">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-file-pdf"></i> Dokumen</h5>
+                            <a href="PUBLIKASI WEB KE INTERNET_Part21.pdf" target="_blank" class="btn btn-danger">Lihat Dokumen PDF</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="informasi">
-      <h2>Informasi</h2>
-      <div class="sub-section">
-        <h3>Layanan</h3>
-        <p>
-          Paket Harga Layanan: [Deskripsi paket, e.g., Paket Basic: Rp 500.000]
-        </p>
-      </div>
-      <div class="sub-section">
-        <h3>Statistik</h3>
-        <p>Proyek: [Jumlah proyek]</p>
-        <p>Klien Puas: [Jumlah klien]</p>
-        <p>Tahun Pengalaman: [Tahun]</p>
-        <p>Tingkat Kepuasan: [Persentase]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Timeline</h3>
-        <p>Timeline Perkembangan: [Deskripsi timeline]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Pertanyaan Umum</h3>
-        <p>Q: [Pertanyaan]? A: [Jawaban]</p>
-      </div>
+    <section id="informasi" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Informasi</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-concierge-bell"></i> Layanan</h5>
+                            <p>Paket Harga Layanan B aja: 150.000/Rp</p>
+                            <p>Paket Harga Layanan Normal: 230.000/Rp</p>
+                            <p>Paket Harga Layanan Luar Biasa: 350.000/Rp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-chart-bar"></i> Statistik</h5>
+                            <p>Proyek: 0 </p>
+                            <p>Klien Puas: 0 </p>
+                            <p>Tahun Pengalaman: 2026 </p>
+                            <p>Tingkat Kepuasan: 100% </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-timeline"></i> Timeline</h5>
+                            <p>Perkembangan: 1-2 Minggu </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-question-circle"></i> Pertanyaan Umum</h5>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="kontak">
-      <h2>Kontak</h2>
-      <div class="sub-section">
-        <h3>Informasi Kontak</h3>
-        <p>Email: [dyah.tiara200@gmail.com]</p>
-        <p>No Telp: [081399079628]</p>
-        <p>Alamat: [Jl.H.Jimin No 12A]</p>
-        <p>Jam Kerja: [06.00]</p>
-      </div>
-      <div class="sub-section">
-        <h3>Kirim Pesan</h3>
-        <form id="contact-form">
-          <label for="name">Nama Lengkap:</label>
-          <input type="text" id="name" required />
-          <label for="email">Email:</label>
-          <input type="email" id="email" required />
-          <label for="subject">Subjek:</label>
-          <input type="text" id="subject" required />
-          <label for="message">Pesan:</label>
-          <textarea id="message" required></textarea>
-          <button type="submit">Kirim</button>
-        </form>
-      </div>
-      <div class="sub-section">
-        <h3>Media Sosial</h3>
-        <a href="[Link LinkedIn]">LinkedIn</a>
-        <a href="[Link IG]">Instagram</a>
-        <a href="[Link Twitter]">Twitter</a>
-        <a href="[Link Facebook]">Facebook</a>
-        <a href="[Link GitHub]">GitHub</a>
-      </div>
-      <div class="sub-section">
-        <h3>Maps</h3>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153168!3d-37.816279742021665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d4a32f7b2b0!2sMelbourne%20CBD%2C%20Victoria%2C%20Australia!5e0!3m2!1sen!2sid!4v1633072800000!5m2!1sen!2sid"
-          width="600"
-          height="450"
-          style="border: 0"
-          allowfullscreen=""
-          loading="lazy"
-        ></iframe>
-      </div>
-      <div class="sub-section">
-        <h3>Pertanyaan Umum</h3>
-        <p>Q: [Pertanyaan]? A: [Jawaban]</p>
-      </div>
+    <section id="kontak" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Kontak</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-phone"></i> Informasi Kontak</h5>
+                            <p>Email: dyah.tiara200@gmail.com </p>
+                            <p>No Telp: 081399079628</p>
+                            <p>Alamat: Jl.H.Jimin No 12A</p>
+                            <p>Jam Kerja: 10:00-18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-paper-plane"></i> Kirim Pesan</h5>
+                            <form id="contact-form">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Subjek" required>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" placeholder="Pesan" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Kirim</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-share-alt"></i> Media Sosial</h5>
+                            <a href="[Link LinkedIn]" class="btn btn-outline-primary me-2"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.instagram.com/dyxtyyyy_?igsh=MW92Y2Jnbzd4bmVpNw==" class="btn btn-outline-danger me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="[Link Twitter]" class="btn btn-outline-info me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="[Link Facebook]" class="btn btn-outline-primary me-2"><i class="fab fa-facebook"></i></a>
+                            <a href="https://github.com/dashboard" class="btn btn-outline-dark"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="maps">
+                    <iframe
+                    src="https://www.google.com/maps?q=-6.200000,106.816666&z=15&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0; border-radius:15px;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- Modal untuk Gambar -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-body text-center">
+                    <img id="modal-image" src="Image 2026-01-04 at 10.33.50_d9a02de8.jpg" class="img-fluid" alt="Gambar">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-pink text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2026 Portofolio. Dibuat Dyah Tiara Prameswari.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
