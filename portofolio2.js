@@ -63,7 +63,6 @@ navLinks.forEach((link) => {
   });
 });
 
-// 4. Modal untuk Gambar (Bootstrap Modal)
 function setModalImage(src) {
   document.getElementById("modal-image").src = src;
 }
